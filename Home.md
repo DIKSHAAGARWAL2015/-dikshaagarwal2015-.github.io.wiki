@@ -136,14 +136,7 @@ function e()
 	<br>
 	<br>
 	
-		<div id="menu">
-			<ul>
-				<li>About Us</li>
-				<li>Calculator</li>
-			</ul>
-		</div>
-
-<p>
+	<p>
 <font face="Algerian"><h3>Name - Diksha Agarwal</h3>
 	<h3>Father's name - Rajesh Agarwal</h3> 
 	<h3>Mother's name- Sangeeta Agarwal</h3>
