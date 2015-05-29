@@ -132,25 +132,30 @@ function e()
 </script>
 </head>
 <body>
-<font face="Algerian"><center><h1>Calculator Created by Diksha Agarwal</h1></center></font><br>
+<h1 align="center"><font face="Algerian">Web Development Task1</font></h1>
+	<br>
+	<br>
+	
+		<div id="menu">
+			<ul>
+				<li>About Us</li>
+				<li>Calculator</li>
+			</ul>
+		</div>
 
-<div id="menu">
-	<ul>
-		<li>About Us</li>
-		<li>Calculator</li>
-	</ul>	
-</div>
-<div class="box">
-	<div class="display"><input type="text" readonly size="18" id="d"></div>
-	<div class="keys">
-		<p><input type="button" class="button gray" value="mrc" onclick='c("Created....................")'><input type="button" class="button gray" value="m-" onclick='c("...............by............")'><input type="button" class="button gray" value="m+" onclick='c(".....................Diksha")'><input type="button" class="button pink" value="/" onclick='v("/")'></p>
-		<p><input type="button" class="button black" value="7" onclick='v("7")'><input type="button" class="button black" value="8" onclick='v("8")'><input type="button" class="button black" value="9" onclick='v("9")'><input type="button" class="button pink" value="*" onclick='v("*")'></p>
-		<p><input type="button" class="button black" value="4" onclick='v("4")'><input type="button" class="button black" value="5" onclick='v("5")'><input type="button" class="button black" value="6" onclick='v("6")'><input type="button" class="button pink" value="-" onclick='v("-")'></p>
-		<p><input type="button" class="button black" value="1" onclick='v("1")'><input type="button" class="button black" value="2" onclick='v("2")'><input type="button" class="button black" value="3" onclick='v("3")'><input type="button" class="button pink" value="+" onclick='v("+")'></p>
-		<p><input type="button" class="button black" value="0" onclick='v("0")'><input type="button" class="button black" value="." onclick='v(".")'><input type="button" class="button black" value="C" onclick='c("")'><input type="button" class="button orange" value="=" onclick='e()'></p>
-	</div>
-</div>
-
+<p>
+<font face="Algerian"><h3>Name - Diksha Agarwal</h3>
+	<h3>Father's name - Rajesh Agarwal</h3> 
+	<h3>Mother's name- Sangeeta Agarwal</h3>
+	<h3> Branch : EEE </h3>
+	<h3> Institue currently studying : NITT</h3>
+	<h3>    Roll no- 107114026</h3>
+	<h3> Aim - to become a successful person</h3>
+	<h3> Strength- hardworking , punctual, confident</h3>
+	<h3> Weakness- impatient , emotional</h3>
+	<h3> Motivation - my parents </h3>
+	<h2> <center> THANKS</center></h2></font>
+</p>
 </body>
 <!-----Created by Diksha Agarwal------->
 </html>
