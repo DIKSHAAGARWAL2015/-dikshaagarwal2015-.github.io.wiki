@@ -133,10 +133,7 @@ function e()
 </head>
 <body>
 <h1 align="center"><font face="Algerian">Web Development Task1</font></h1>
-	<br>
-	<br>
 	
-	<p>
 <font face="Algerian"><h3>Name - Diksha Agarwal</h3>
 	<h3>Father's name - Rajesh Agarwal</h3> 
 	<h3>Mother's name- Sangeeta Agarwal</h3>
@@ -148,7 +145,7 @@ function e()
 	<h3> Weakness- impatient , emotional</h3>
 	<h3> Motivation - my parents </h3>
 	<h2> <center> THANKS</center></h2></font>
-</p>
+
 </body>
 <!-----Created by Diksha Agarwal------->
 </html>
